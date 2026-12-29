@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import {
   ArrowRight,
   Code2,
@@ -34,6 +35,7 @@ function WhyIcon({ type }: { type: WhyChooseItem['icon'] }) {
 }
 
 export function ProcessSection({ onOpenInquiry }: ProcessSectionProps) {
+  const [activeStep, setActiveStep] = useState('01');
   return (
     <section
       id="process"
@@ -93,25 +95,23 @@ export function ProcessSection({ onOpenInquiry }: ProcessSectionProps) {
           </div>
 
           <div className="reveal-stagger grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
-            {PROCESS_STEPS.map((step) => (
-              <article
-                key={step.number}
-                data-reveal
-                className="h-full bg-bg-surface border border-border-subtle rounded-2xl p-6 flex flex-col gap-4"
-              >
-                <span className="font-mono text-[28px] leading-none font-medium text-accent-bright tabular-nums">
-                  {step.number}
-                </span>
-                <div className="flex flex-col gap-2 pt-2 border-t border-border-subtle">
-                  <h3 className="font-display text-[19px] leading-[26px] font-bold text-white">
-                    {step.title}
-                  </h3>
-                  <p className="text-[14px] leading-[23px] text-text-muted">
-                    {step.description}
-                  </p>
-                </div>
-              </article>
-            ))}
+            {PROCESS_STEPS.map((step) => {
+              const isActive = activeStep === step.number;
+              return (
+                <button type="button" key={step.number} data-reveal aria-expanded={isActive}
+                  onClick={() => setActiveStep(isActive ? '' : step.number)}
+                  className={`h-full text-left bg-bg-surface border rounded-2xl p-6 flex flex-col gap-4 transition-all duration-200 hover:-translate-y-1 hover:border-accent/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright ${isActive ? 'border-accent/70 bg-accent-soft/40' : 'border-border-subtle'}`}>
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-[28px] leading-none font-medium text-accent-bright tabular-nums">{step.number}</span>
+                    <span className="text-accent-bright text-xl" aria-hidden="true">{isActive ? '−' : '+'}</span>
+                  </div>
+                  <div className="flex flex-col gap-2 pt-3 border-t border-border-subtle">
+                    <h3 className="font-display text-[17px] leading-[24px] font-bold text-white">{step.title}</h3>
+                    {isActive && <p className="text-[13px] leading-[21px] text-text-muted">{step.description}</p>}
+                  </div>
+                </button>
+              );
+            })}
           </div>
         </div>
       </div>
