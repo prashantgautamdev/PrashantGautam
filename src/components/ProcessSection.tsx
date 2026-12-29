@@ -5,10 +5,6 @@ import {
   Palette,
   Smartphone,
   TrendingUp,
-  Search,
-  Layers3,
-  ClipboardCheck,
-  Rocket,
 } from 'lucide-react';
 import {
   PROCESS_STEPS,
