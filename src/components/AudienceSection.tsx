@@ -1,5 +1,7 @@
 import {
   GraduationCap,
+  Building2,
+  Rocket,
   Scissors,
   Stethoscope,
   Store,
@@ -19,6 +21,10 @@ function AudienceIcon({ type }: { type: AudienceItem['icon'] }) {
       return <Stethoscope className="w-5 h-5" aria-hidden="true" />;
     case 'coaching':
       return <GraduationCap className="w-5 h-5" aria-hidden="true" />;
+    case 'realestate':
+      return <Building2 className="w-5 h-5" aria-hidden="true" />;
+    case 'startup':
+      return <Rocket className="w-5 h-5" aria-hidden="true" />;
   }
 }
 
@@ -37,15 +43,14 @@ export function AudienceSection() {
             Who I Help
           </span>
           <h2 className="font-display text-[28px] leading-[36px] md:text-[38px] md:leading-[46px] tracking-[-0.025em] font-bold text-white text-balance">
-            Built for Growing Local Businesses
+            Digital Experiences for Ambitious Industries
           </h2>
           <p className="text-[15px] leading-[24px] text-text-muted">
-            Tailored websites, local search visibility, and WhatsApp lead
-            systems designed for businesses that serve real local customers.
+            Different industries have different customer journeys. The digital experience should reflect the way people discover, compare and choose your business.
           </p>
         </div>
 
-        <div className="reveal-stagger grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 items-stretch">
+        <div className="reveal-stagger grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch">
           {TARGET_AUDIENCE.map((item) => (
             <article
               key={item.id}
