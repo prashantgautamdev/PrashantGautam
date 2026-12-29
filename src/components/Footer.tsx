@@ -11,25 +11,18 @@ import { PGLogo } from './PGLogo';
 
 interface FooterProps {
   onOpenInquiry: (context?: string, defaultService?: ServiceCategory) => void;
-  isPortfolio?: boolean;
 }
 
-export function Footer({
-  onOpenInquiry,
-  isPortfolio = false,
-}: FooterProps) {
+export function Footer({ onOpenInquiry }: FooterProps) {
   return (
     <footer className="site-footer">
       <div className="site-container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <a href="/" aria-label="Prashant Gautam home">
-              <PGLogo subtitle={isPortfolio ? 'AI/ML student & developer' : 'Digital partner'} />
-            </a>
+            <a href="/" aria-label="Prashant Gautam home"><PGLogo subtitle="Digital partner" /></a>
             <p className="footer-description">
-              {isPortfolio
-                ? 'Learning, building, and exploring how technology can bring ideas to life.'
-                : 'Modern websites and practical digital solutions to help independent businesses grow with confidence.'}
+              Modern websites and practical digital solutions to help
+              independent businesses grow with confidence.
             </p>
             <div className="social-links">
               <a className="social-link" href={BRAND_INFO.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">

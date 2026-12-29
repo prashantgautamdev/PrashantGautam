@@ -1,38 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
-  <title id="title">Prashant Gautam — AI/ML Student &amp; Developer</title>
-  <desc id="description">A monochrome portfolio for Prashant Gautam, an AI/ML student and developer.</desc>
+  <title id="title">Prashant Gautam — Digital Growth</title>
+  <desc id="description">Modern websites and digital growth systems for local businesses.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#161616"/>
-      <stop offset="1" stop-color="#050505"/>
+      <stop offset="0" stop-color="#181011"/>
+      <stop offset="1" stop-color="#080808"/>
     </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#b9b9b9"/>
-      <stop offset=".35" stop-color="#555"/>
-      <stop offset="1" stop-color="#161616"/>
-    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#f20d1a" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#f20d1a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
   <rect width="1200" height="630" fill="url(#background)"/>
-  <circle cx="850" cy="320" r="330" fill="#fff" opacity=".035"/>
-  <text x="88" y="146" fill="#bcbab5" font-family="Arial, sans-serif" font-size="18" letter-spacing="5">AI/ML STUDENT  ·  DEVELOPER</text>
-  <text x="82" y="286" fill="#f2f0eb" font-family="Georgia, serif" font-size="92">Prashant</text>
-  <text x="82" y="378" fill="#bdbbb5" font-family="Georgia, serif" font-size="92" font-style="italic">Gautam</text>
-  <text x="88" y="436" fill="#d0cec8" font-family="Arial, sans-serif" font-size="20" letter-spacing="1">Building ideas through technology.</text>
-  <g transform="translate(650 150)">
-    <rect x="38" y="0" width="410" height="284" rx="13" fill="#171717" stroke="#aaa" stroke-width="3"/>
-    <rect x="54" y="16" width="378" height="252" rx="3" fill="#090909"/>
-    <rect x="54" y="16" width="378" height="25" fill="#1b1b1b"/>
-    <text x="72" y="33" fill="#ddd" font-family="monospace" font-size="9">PG / WORKSPACE</text>
-    <g fill="#888" font-family="monospace" font-size="10">
-      <text x="72" y="72">01  import { useEffect } from "react";</text>
-      <text x="72" y="98">02</text>
-      <text x="72" y="124">03  export function Experience() {</text>
-      <text x="72" y="150">04    const [active, setActive] = useState(false);</text>
-      <text x="72" y="176">05</text>
-      <text x="72" y="202">06    return &lt;Canvas camera={{ position: [0, 0, 5] }} /&gt;;</text>
-      <text x="72" y="228">07  }</text>
-    </g>
-    <path d="M22 289H464L511 323Q513 328 501 330H-15Q-27 328-24 323Z" fill="url(#metal)" stroke="#888" stroke-width="2"/>
-    <path d="M167 292H320L339 312H148Z" fill="#272727" stroke="#777" stroke-width="1"/>
-  </g>
+  <circle cx="1020" cy="90" r="430" fill="url(#glow)"/>
+  <rect x="76" y="78" width="82" height="82" rx="20" fill="#141414" stroke="#363636" stroke-width="2"/>
+  <text x="117" y="135" fill="#ffffff" font-family="Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle">P<tspan fill="#f20d1a">G</tspan></text>
+  <text x="76" y="268" fill="#f20d1a" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="3">DIGITAL GROWTH PARTNER</text>
+  <text x="76" y="365" fill="#ffffff" font-family="Arial, sans-serif" font-size="66" font-weight="700">Prashant Gautam</text>
+  <text x="76" y="430" fill="#ffffff" font-family="Arial, sans-serif" font-size="36">Helping Local Businesses Grow Online.</text>
+  <text x="76" y="510" fill="#b5b5b5" font-family="Arial, sans-serif" font-size="24">Websites · E-commerce · Local SEO · WhatsApp</text>
+  <rect x="76" y="554" width="1048" height="2" fill="#363636"/>
 </svg>
