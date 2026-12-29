@@ -4,6 +4,10 @@ import {
   Palette,
   Smartphone,
   TrendingUp,
+  Search,
+  Layers3,
+  ClipboardCheck,
+  Rocket,
 } from 'lucide-react';
 import {
   PROCESS_STEPS,
@@ -66,15 +70,15 @@ export function ProcessSection({ onOpenInquiry }: ProcessSectionProps) {
           </div>
         </div>
 
-        {/* 3-Step Process */}
+        {/* Seven-step delivery process */}
         <div className="flex flex-col gap-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div data-reveal className="flex flex-col gap-2 max-w-2xl">
               <span className="text-[13px] font-semibold uppercase tracking-wider text-accent-bright">
-                3-Step Process
+                7-Step Process
               </span>
               <h2 className="font-display text-[28px] leading-[36px] md:text-[38px] md:leading-[46px] tracking-[-0.025em] font-bold text-white text-balance">
-                Simple Path from Idea to Growth
+                A Clear Path from First Brief to Ongoing Support
               </h2>
             </div>
 
@@ -88,7 +92,7 @@ export function ProcessSection({ onOpenInquiry }: ProcessSectionProps) {
             </button>
           </div>
 
-          <div className="reveal-stagger grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <div className="reveal-stagger grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
             {PROCESS_STEPS.map((step) => (
               <article
                 key={step.number}
