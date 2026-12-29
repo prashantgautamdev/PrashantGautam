@@ -24,7 +24,7 @@ export interface AudienceItem {
   id: string;
   title: string;
   description: string;
-  icon: 'retail' | 'restaurant' | 'salon' | 'clinic' | 'coaching';
+  icon: 'retail' | 'restaurant' | 'salon' | 'clinic' | 'coaching' | 'realestate' | 'startup';
 }
 
 export interface WhyChooseItem {
@@ -168,6 +168,18 @@ export const TARGET_AUDIENCE: AudienceItem[] = [
     description: 'Course pages, lead capture forms, and automated student follow-ups.',
     icon: 'coaching',
   },
+  {
+    id: 'real-estate',
+    title: 'Real Estate',
+    description: 'Present properties, capture buyer enquiries and make it easy to arrange a viewing.',
+    icon: 'realestate',
+  },
+  {
+    id: 'startups',
+    title: 'Startups & Founders',
+    description: 'Explain your product clearly, build credibility and give early customers a way to connect.',
+    icon: 'startup',
+  },
 ];
 
 export const WHY_CHOOSE_ME: WhyChooseItem[] = [
@@ -198,19 +210,11 @@ export const WHY_CHOOSE_ME: WhyChooseItem[] = [
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [
-  {
-    number: '01',
-    title: 'Call / WhatsApp Chat',
-    description: 'Understand your business goals and requirements.',
-  },
-  {
-    number: '02',
-    title: 'Design & Build',
-    description: 'Create a fast, clean, and modern website/system.',
-  },
-  {
-    number: '03',
-    title: 'Launch & Grow',
-    description: 'Go live, connect Google & WhatsApp, and start growing.',
-  },
+  { number: '01', title: 'Discovery & conversation', description: 'Understand your business, audience, goals and the challenge the project needs to solve.' },
+  { number: '02', title: 'Strategy & scope', description: 'Agree on priorities, pages, features, content needs and a practical project scope.' },
+  { number: '03', title: 'Structure & wireframes', description: 'Map the user journey and page structure before moving into visual design.' },
+  { number: '04', title: 'Visual design', description: 'Shape the brand-led interface, responsive layouts and key interaction patterns.' },
+  { number: '05', title: 'Development & integration', description: 'Build the experience and connect the agreed forms, links and business tools.' },
+  { number: '06', title: 'Review, testing & launch', description: 'Check key flows across screen sizes, refine details and prepare the site for launch.' },
+  { number: '07', title: 'Ongoing support', description: 'Discuss updates, improvements and the next useful steps after the website goes live.' },
 ];
