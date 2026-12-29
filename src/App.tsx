@@ -30,12 +30,12 @@ const PAGE_METADATA: Record<string, { title: string; description: string }> = {
   'who-we-help': {
     title: 'Who I Help — Prashant Gautam',
     description:
-      'Digital growth services for local shops, restaurants, salons, clinics, coaching centres, and small businesses.',
+      'Digital experiences for retail, restaurants, education, healthcare, real estate and startups.',
   },
   process: {
     title: 'Process — Prashant Gautam',
     description:
-      'Learn how we plan, design, build, and launch your website and digital growth setup.',
+      'Explore the seven-step process from discovery and strategy through launch and ongoing support.',
   },
   contact: {
     title: 'Contact — Prashant Gautam',
