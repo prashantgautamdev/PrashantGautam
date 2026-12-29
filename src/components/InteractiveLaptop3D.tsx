@@ -116,11 +116,11 @@ export function InteractiveLaptop3D() {
     scene.add(fillLight);
 
     // Signature neon red rim & backlight
-    const redRim = new THREE.DirectionalLight('#D7DCE4', 0.65);
+    const redRim = new THREE.DirectionalLight('#F20D1A', 1.8);
     redRim.position.set(-2.4, 2.6, -4.6);
     scene.add(redRim);
 
-    const redGlowPoint = new THREE.PointLight('#FFFFFF', 0.7, 9, 2);
+    const redGlowPoint = new THREE.PointLight('#F20D1A', 3.2, 9, 2);
     redGlowPoint.position.set(1.4, -0.7, -1.2);
     scene.add(redGlowPoint);
 
