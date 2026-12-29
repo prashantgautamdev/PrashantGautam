@@ -47,9 +47,9 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
       height * 0.16,
       540
     );
-    glow.addColorStop(0, 'rgba(255, 255, 255, 0.12)');
-    glow.addColorStop(0.55, 'rgba(255, 255, 255, 0.04)');
-    glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+    glow.addColorStop(0, 'rgba(242, 13, 26, 0.32)');
+    glow.addColorStop(0.55, 'rgba(255, 38, 50, 0.1)');
+    glow.addColorStop(1, 'rgba(242, 13, 26, 0)');
     ctx.fillStyle = glow;
     ctx.fillRect(0, 0, width, height);
 
@@ -66,7 +66,7 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
     ctx.textAlign = 'left';
     ctx.fillStyle = '#FFFFFF';
     ctx.fillText('P', 84, 67);
-    ctx.fillStyle = '#BDBDBD';
+    ctx.fillStyle = '#F20D1A';
     ctx.fillText('G', 96, 67);
 
     ctx.fillStyle = '#FFFFFF';
@@ -86,8 +86,8 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
 
     // Top-right CTA button
     const ctaGrad = ctx.createLinearGradient(width - 214, 46, width - 76, 86);
-    ctaGrad.addColorStop(0, '#E0E0E0');
-    ctaGrad.addColorStop(1, '#AFAFAF');
+    ctaGrad.addColorStop(0, '#FF2632');
+    ctaGrad.addColorStop(1, '#F20D1A');
     drawRoundedRect(ctx, width - 214, 45, 138, 42, 21);
     ctx.fillStyle = ctaGrad;
     ctx.fill();
@@ -101,7 +101,7 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
     ctx.fillRect(76, 108, width - 152, 1.5);
 
     // Center hero kicker
-    ctx.fillStyle = '#BDBDBD';
+    ctx.fillStyle = '#F20D1A';
     ctx.font = '700 18px "Plus Jakarta Sans", Arial, sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText('DIGITAL GROWTH PARTNER', width / 2, 224);
@@ -118,7 +118,7 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
     );
     titleGrad.addColorStop(0, '#FFFFFF');
     titleGrad.addColorStop(0.5, '#FF6A72');
-    titleGrad.addColorStop(1, '#AFAFAF');
+    titleGrad.addColorStop(1, '#F20D1A');
     ctx.fillStyle = titleGrad;
     ctx.fillText('Experiences That Grow.', width / 2, 376);
 
@@ -138,8 +138,8 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
       width / 2 + 126,
       538
     );
-    btnGrad.addColorStop(0, '#E0E0E0');
-    btnGrad.addColorStop(1, '#AFAFAF');
+    btnGrad.addColorStop(0, '#FF2632');
+    btnGrad.addColorStop(1, '#F20D1A');
     drawRoundedRect(ctx, width / 2 - 126, 484, 252, 54, 27);
     ctx.fillStyle = btnGrad;
     ctx.fill();
@@ -161,8 +161,8 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
 
     // Layered growth curve waves
     const waves = [
-      { color: 'rgba(220, 220, 220, 0.14)', offset: 14, amp: 44, freq: 0.0044 },
-      { color: 'rgba(255, 255, 255, 0.1)', offset: 34, amp: 32, freq: 0.0058 },
+      { color: 'rgba(242, 13, 26, 0.55)', offset: 14, amp: 44, freq: 0.0044 },
+      { color: 'rgba(255, 38, 50, 0.42)', offset: 34, amp: 32, freq: 0.0058 },
       { color: 'rgba(255, 255, 255, 0.12)', offset: 54, amp: 24, freq: 0.007 },
     ];
     waves.forEach((w) => {
@@ -184,7 +184,7 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
     });
 
     // Crisp red rising line
-    ctx.strokeStyle = 'rgba(230, 230, 230, 0.6)';
+    ctx.strokeStyle = 'rgba(255, 38, 50, 0.85)';
     ctx.lineWidth = 2.5;
     ctx.beginPath();
     for (let x = 84; x <= width - 84; x += 12) {
@@ -199,81 +199,9 @@ export function createScreenTexture(maxAnisotropy: number): THREE.CanvasTexture 
 
     // Soft glass border on showcase frame
     drawRoundedRect(ctx, 84, 590, width - 168, 178, 18);
-    ctx.strokeStyle = 'rgba(230, 230, 230, 0.22)';
+    ctx.strokeStyle = 'rgba(255, 38, 50, 0.4)';
     ctx.lineWidth = 1.5;
     ctx.stroke();
-  }
-
-  if (ctx) {
-    ctx.fillStyle = '#090909';
-    ctx.fillRect(0, 0, width, height);
-    ctx.fillStyle = '#111111';
-    ctx.fillRect(0, 0, width, 54);
-    ctx.fillStyle = '#e8e8e8';
-    ctx.font = '600 19px Arial, sans-serif';
-    ctx.textAlign = 'left';
-    ctx.textBaseline = 'middle';
-    ctx.fillText('PG  /  WORKSPACE', 36, 28);
-    ctx.fillStyle = '#8b8b8b';
-    ctx.font = '15px Arial, sans-serif';
-    ctx.fillText('File     Edit     View     Run', 264, 28);
-    ctx.fillStyle = '#101010';
-    ctx.fillRect(0, 54, 236, height - 90);
-    ctx.fillStyle = '#777777';
-    ctx.font = '14px Arial, sans-serif';
-    ctx.fillText('EXPLORER', 32, 90);
-    ctx.fillStyle = '#bcbcbc';
-    ctx.font = '15px monospace';
-    ['v  portfolio', '   -  src', '      App.tsx', '      main.tsx', '      styles.css', '   -  public', '   -  package.json'].forEach(
-      (line, index) => ctx.fillText(line, 32, 132 + index * 34)
-    );
-    ctx.fillStyle = '#111111';
-    ctx.fillRect(236, 54, width - 236, 36);
-    ctx.fillStyle = '#dddddd';
-    ctx.fillText('App.tsx', 264, 72);
-    ctx.fillStyle = '#999999';
-    ctx.font = '16px monospace';
-    const codeLines = [
-      '01  import { useEffect, useState } from "react";',
-      '02',
-      '03  export function Experience() {',
-      '04    const [active, setActive] = useState(false);',
-      '05',
-      '06    useEffect(() => {',
-      '07      const observer = new IntersectionObserver(',
-      '08        ([entry]) => setActive(entry.isIntersecting)',
-      '09      );',
-      '10      observer.observe(section.current);',
-      '11      return () => observer.disconnect();',
-      '12    }, []);',
-      '13',
-      '14    return <Canvas camera={{ position: [0, 0, 5] }} />;',
-      '15  }',
-    ];
-    codeLines.forEach((line, index) => {
-      ctx.fillStyle = index === 2 || index === 14 ? '#dddddd' : '#969696';
-      ctx.fillText(line, 264, 132 + index * 37);
-    });
-    ctx.fillStyle = '#191919';
-    ctx.fillStyle = '#191919';
-    drawRoundedRect(ctx, width - 316, height - 208, 274, 150, 12);
-    ctx.fill();
-    ctx.strokeStyle = '#383838';
-    ctx.lineWidth = 1;
-    ctx.stroke();
-    ctx.fillStyle = '#d7d7d7';
-    ctx.font = '600 14px Arial, sans-serif';
-    ctx.fillText('AI ASSISTANT', width - 294, height - 180);
-    ctx.fillStyle = '#a1a1a1';
-    ctx.font = '13px Arial, sans-serif';
-    ctx.fillText('How can I refine this interaction?', width - 294, height - 148);
-    ctx.fillStyle = '#777777';
-    ctx.fillText('Review motion, then tune the easing.', width - 294, height - 123);
-    ctx.fillStyle = '#151515';
-    ctx.fillRect(0, height - 36, width, 36);
-    ctx.fillStyle = '#a4a4a4';
-    ctx.font = '13px Arial, sans-serif';
-    ctx.fillText('main  /  portfolio  /  ready', 28, height - 18);
   }
 
   const texture = new THREE.CanvasTexture(canvas);
@@ -349,7 +277,7 @@ export function createKeyboardTexture(
         const kw = units * unitW;
         // Subtle red backlight halo around key edge
         drawRoundedRect(eCtx, curX - 1.5, curY - 1.5, kw + 3, row.h + 3, 7);
-        eCtx.fillStyle = 'rgba(230, 230, 230, 0.12)';
+        eCtx.fillStyle = 'rgba(242, 13, 26, 0.32)';
         eCtx.fill();
 
         // Dark matte carbon keycap body
@@ -360,7 +288,7 @@ export function createKeyboardTexture(
         ctx.fillStyle = keyGrad;
         ctx.fill();
 
-        ctx.strokeStyle = 'rgba(230, 230, 230, 0.12)';
+        ctx.strokeStyle = 'rgba(255, 38, 50, 0.22)';
         ctx.lineWidth = 1;
         ctx.stroke();
 
@@ -435,7 +363,7 @@ export function createLidLogoTexture(maxAnisotropy: number): THREE.CanvasTexture
     drawRoundedRect(ctx, cx - 76, cy - 76, 152, 152, 34);
     ctx.fillStyle = 'rgba(20, 20, 20, 0.85)';
     ctx.fill();
-    ctx.strokeStyle = '#AFAFAF';
+    ctx.strokeStyle = '#F20D1A';
     ctx.lineWidth = 5;
     ctx.stroke();
 
@@ -445,11 +373,11 @@ export function createLidLogoTexture(maxAnisotropy: number): THREE.CanvasTexture
     ctx.textAlign = 'center';
     ctx.fillStyle = '#FFFFFF';
     ctx.fillText('P', cx - 26, cy + 4);
-    ctx.fillStyle = '#BDBDBD';
+    ctx.fillStyle = '#F20D1A';
     ctx.fillText('G', cx + 28, cy + 4);
 
     // Subtle red underline bar
-    ctx.fillStyle = '#BDBDBD';
+    ctx.fillStyle = '#F20D1A';
     ctx.fillRect(cx - 48, cy + 52, 34, 5);
 
     ctx.fillStyle = 'rgba(255, 255, 255, 0.82)';
@@ -480,8 +408,8 @@ export function createGroundShadowTexture(): THREE.CanvasTexture {
       size / 2,
       size * 0.48
     );
-    grad.addColorStop(0, 'rgba(230, 230, 230, 0.17)');
-    grad.addColorStop(0.45, 'rgba(100, 100, 100, 0.12)');
+    grad.addColorStop(0, 'rgba(242, 13, 26, 0.34)');
+    grad.addColorStop(0.45, 'rgba(90, 8, 14, 0.22)');
     grad.addColorStop(0.75, 'rgba(10, 10, 10, 0.12)');
     grad.addColorStop(1, 'rgba(10, 10, 10, 0)');
     ctx.fillStyle = grad;
