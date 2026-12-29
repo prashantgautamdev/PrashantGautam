@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { NAV_ITEMS, ServiceCategory } from './data/agencyData';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { HomeSections } from './components/HomeSections';
 import { ServicesSection } from './components/ServicesSection';
 import { ProjectsSection } from './components/ProjectsSection';
 import { AudienceSection } from './components/AudienceSection';
@@ -145,7 +146,13 @@ export default function App() {
 
       <main id="main-content" tabIndex={-1} className="flex-1">
         {currentPage.id === 'home' && (
-          <Hero onOpenInquiry={handleOpenInquiry} />
+          <>
+            <Hero onOpenInquiry={handleOpenInquiry} />
+            <ServicesSection onOpenInquiry={handleOpenInquiry} />
+            <ProjectsSection onOpenInquiry={handleOpenInquiry} />
+            <AudienceSection />
+            <HomeSections onOpenInquiry={handleOpenInquiry} />
+          </>
         )}
         {currentPage.id === 'services' && (
           <ServicesSection onOpenInquiry={handleOpenInquiry} />
